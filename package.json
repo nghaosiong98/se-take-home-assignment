@@ -1,0 +1,15 @@
+{
+  "name": "mcdonalds-order-controller",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "McDonald's automated cooking bot order controller",
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node src/cli.js",
+    "simulate": "node src/simulation.js",
+    "test": "node --test tests/orderQueue.test.js tests/botManager.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
